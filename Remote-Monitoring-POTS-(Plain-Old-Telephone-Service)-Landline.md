@@ -40,7 +40,7 @@ Included is a modified copy of play_audio.py named play_audio_dial_out_remote_co
 # Produces:
 
 
-# Greenhouse envrionmental data as text-to-speech audio, RTTY audio, and SSTV audio as a single audio file played by play_audio.py via a modem connected to a POTS (plain old telephone service) landline.
+# Greenhouse environmental data as text-to-speech audio, RTTY audio, and SSTV audio as a single audio file played by play_audio.py via a modem connected to a POTS (plain old telephone service) landline.
 
 greenhousestatusttsrttysstvpots.py is a Python script that retrieves the latest greenhouse environmental data produced by /Greenhouse/greenhouse.py in CSV format and produces text-to-speech audio output and RTTY audio output greenhousestatusttsrttysstvpots.py then retrieves an image file produced by /Greenhouse/camera.py and produces SSTV audio output. Both the CSV file and image file are retrieved using the wget application.  Text-to-speech audio is produced using the Ubuntu speech-dispatcher. RTTY audio data is produced using the minimodem application. SSTV audio data is produced using the PySSTV Puython class. Audio from the text-to-speech output, RTTY output and SSTV output are concatenated into one audio file that is played using the using the play_audio.py Python application when an incoming call is detected. 
 
