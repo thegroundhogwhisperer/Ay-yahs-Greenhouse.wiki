@@ -1,4 +1,4 @@
-Welcome to the Ay-yahs-Greenhouse wiki!
+Welcome to the Ay-yah's Greenhouse wiki!
 
 Introduction
 
