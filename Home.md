@@ -1,6 +1,6 @@
-Welcome to the Ay-yah's Greenhouse wiki!
+# Welcome to the Ay-yah's GreenhousePi Automation System wiki!
 
-Introduction
+# Introduction
 
 Ay-yahs Raspberry Pi Greenhouse Automation and Remote Environmental System Monitoring Project
 
