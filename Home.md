@@ -1,4 +1,4 @@
-# Welcome to the Ay-yah's GreenhousePi Automation System wiki!
+# Welcome to the Ay-yah's GreenhousePi Automation System Wiki!
 
 # Introduction
 
