@@ -14,17 +14,17 @@ This is a for-fun project created for the purpose of automating and remotely mon
     * SMS/Email Alerts
     * Historic Data
 
-### Equipment Control
-..*Vent Window
-..*Irrigation
-..*Fan Control
-..*Lighting Control
+* Equipment Control
+    * Vent Window
+    * Irrigation
+    * Fan Control
+    * Lighting Control
 
-### Sensors
-..*Temperature
-..*Humidity
-..*Luminosity
-..*Soil Moisture
+* Sensors
+    * Temperature
+    * Humidity
+    * Luminosity
+    * Soil Moisture
 
 
 ![Greenhouse Structure Image Distant](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Distant%20Small%20Image.png)
