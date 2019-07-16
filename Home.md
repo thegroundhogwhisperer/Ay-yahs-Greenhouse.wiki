@@ -9,10 +9,10 @@ This is a for-fun project created for the purpose of automating and remotely mon
 ## Features
 
 ### Remote Management
-..*Web Portal
-..*Desktop Interface
-..*SMS/Email Alerts
-..*Historic Data
+    * Web Portal
+    * Desktop Interface
+    * SMS/Email Alerts
+    * Historic Data
 
 ### Equipment Control
 ..*Vent Window
