@@ -8,7 +8,7 @@ This is a for-fun project created for the purpose of automating and remotely mon
 
 ## Features
 
-### Remote Management
+* Remote Management
     * Web Portal
     * Desktop Interface
     * SMS/Email Alerts
