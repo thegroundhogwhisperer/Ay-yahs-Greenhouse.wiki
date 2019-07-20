@@ -1,9 +1,5 @@
 # Welcome to the Ay-yah's GreenhousePi Automation System wiki!
 
-![Greenhouse Structure Image Distant](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Distant%20Small%20Image.png)
-
-![Greenhouse Structure Image Near](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Entrance%20Small%20Image.png)
-
 ![Greenhouse Structure Interior](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Interior%20Small%20Image.png)
 
 
@@ -20,7 +16,7 @@ This is a for-fun project created for the purpose of automating and remotely mon
     * Desktop Interface
     * SMS/Email Alerts
     * Historic Data
-
+    * Scheduled/Sensor Irrigation
 * Equipment Control
     * Vent Window
     * Irrigation
@@ -33,7 +29,7 @@ This is a for-fun project created for the purpose of automating and remotely mon
     * Luminosity
     * Soil Moisture
 
-
+Proceed to next section:  Section 1. System Purpose - https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/1.-System-Purpose
 
 # Example desktop interface GUI screenshot
 
