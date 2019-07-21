@@ -1,6 +1,6 @@
 # Welcome to the Ay-yah's GreenhousePi Automation System wiki!
 
-![Greenhouse Structure Interior](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Interior%20Small%20Image.png)
+![Greenhouse Automation HAT DHT22 Sensor Connection Illustration](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Instructions/Greenhouse_Automation_HAT_Sensor_Connect_Image_0.png)
 
 
 # Introduction
