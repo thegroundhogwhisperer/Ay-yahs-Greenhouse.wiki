@@ -1,8 +1,5 @@
 # Welcome to the Ay-yah's GreenhousePi Automation System wiki!
 
-![Greenhouse Automation HAT DHT22 Sensor Connection Illustration](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Instructions/Greenhouse_Automation_HAT_Sensor_Connect_Image_0.png)
-
-
 # Introduction
 
 Ay-yahs Raspberry Pi Greenhouse Automation and Remote Environmental System Monitoring Project
