@@ -2,6 +2,8 @@
 
 ![Greenhouse Structure Interior](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Interior%20Small%20Image.png)
 
+![Greenhouse Structure Image Near](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Entrance%20Small%20Image.png)
+
 # Introduction
 
 Ay-yahs Raspberry Pi Greenhouse Automation and Remote Environmental System Monitoring Project
