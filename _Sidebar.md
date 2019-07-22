@@ -1,9 +1,10 @@
 # Ay-yah's Greenhouse
 
-Want to get started building your own automated GreenhousePi although you do not have any hardware other than your Pi? You can perform Section 3 - Software Installation until your additional hardware arrives! (DHT22 Temperature/Humidity Sensor, Pimoroni Automation HAT, etc.)
+Download the pre-built Ay-yah's GreenhousePi version 1.03 Raspbian disk image from this reposities release page here:
+
+https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/releases
+
+Do not want to reload your Raspberry Pi's SD card? You can perform Section 3 - Software Installation now.
 
 https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/3.-Software-Installation
 
-Check out our Wiki section  3.1 - Get Started Building for the basics of how to get your own a base system up and running.
-
-https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/3.1-Get-Started-Building
