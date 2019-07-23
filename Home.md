@@ -16,8 +16,10 @@ This is a for-fun project created for the purpose of automating and remotely mon
     * Web Portal
     * Desktop Interface
     * SMS/Email Alerts
+    * Email Reports
     * Historic Data
     * Scheduled/Sensor Irrigation
+
 * Equipment Control
     * Vent Window
     * Irrigation
