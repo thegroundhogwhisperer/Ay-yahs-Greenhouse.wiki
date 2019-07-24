@@ -33,8 +33,6 @@ This is a for-fun project created for the purpose of automating and remotely mon
     * Luminosity
     * Soil Moisture
 
-#### Proceed to next section:  [Section 1. System Purpose](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/1.-System-Purpose)
-
 
 ### Example desktop interface GUI screenshot
 ![Greenhouse Desktop Interface Screenshot](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Manual%20Operations%20GUI.png)
@@ -50,3 +48,6 @@ This is a for-fun project created for the purpose of automating and remotely mon
 ![Greenhouse Camera Image Animated .GIF Low Resolution](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Camera%20Image%20Animated%20Low%20Resolution.gif)
 
 ![Greenhouse Camera Image High Resolution](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Camera%20Image%20High%20Resolution.jpg)
+
+
+#### Proceed to next section:  [Section 1. System Purpose](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/1.-System-Purpose)
