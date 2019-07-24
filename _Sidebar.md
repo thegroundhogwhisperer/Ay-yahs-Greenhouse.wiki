@@ -25,3 +25,10 @@
 [8. Remote Monitoring POTS (Plain Old Telephone Service) Landline](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/8.-Remote-Monitoring-POTS-(Plain-Old-Telephone-Service)-Landline)
 
 [9. Ubuntu Desktop Alarm Notifications](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/9.-Ubuntu-Desktop-Alarm-Notifications)
+
+***
+
+#### Ay-yah's Greenhouse Automation System Raspbian Image
+
+#### Download the pre-built Ay-yah's GreenhousePi version 1.03 Raspbian disk image from this reposities release page [here](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/releases)
+
