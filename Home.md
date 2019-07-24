@@ -1,16 +1,17 @@
-# Welcome to the Ay-yah's GreenhousePi Automation System wiki!
+# Welcome to the Ay-yah's Raspberry Pi Greenhouse Automation System Project wiki!
 
 ![Greenhouse Structure Image Near](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Entrance%20Small%20Image.png)
 
 ![Greenhouse Structure Interior](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Interior%20Small%20Image.png)
 
-# Introduction
+
+## Introduction
 
 Ay-yahs Raspberry Pi Greenhouse Automation and Remote Environmental System Monitoring Project
 
 This is a for-fun project created for the purpose of automating and remotely monitoring climate control and irrigation in a small greenhouse. System automation is achieved using an ARM based CPU (Raspberry Pi 3) in combination with a Pimoroni Automation HAT. Remote monitoring of environmental conditions is achieved through a layered communication structure. This layered communication is performed using a combination of technologies such as text-to-speech software, Python scripts, and radio frequency transmissions. 
 
-## Features
+### Features
 
 * Remote Management
     * Web Portal
@@ -32,20 +33,20 @@ This is a for-fun project created for the purpose of automating and remotely mon
     * Luminosity
     * Soil Moisture
 
-Proceed to next section:  Section 1. System Purpose - https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/1.-System-Purpose
+#### Proceed to next section:  [Section 1. System Purpose]https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/1.-System-Purpose
 
-# Example desktop interface GUI screenshot
 
+### Example desktop interface GUI screenshot
 ![Greenhouse Desktop Interface Screenshot](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Manual%20Operations%20GUI.png)
 
-# Example web interface screenshot
 
+
+### Example web interface screenshot
 ![Greenhouse Web Interface Screenshot One](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Web%20Interface%20Screenshot%20One.png)
 
 
-# Example camera images
 
+### Example camera images
 ![Greenhouse Camera Image Animated .GIF Low Resolution](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Camera%20Image%20Animated%20Low%20Resolution.gif)
-
 
 ![Greenhouse Camera Image High Resolution](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Camera%20Image%20High%20Resolution.jpg)
