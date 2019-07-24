@@ -30,5 +30,5 @@
 
 #### Ay-yah's Greenhouse Automation System Raspbian Image Version 1.03
 
-#### Download the pre-built Ay-yah's Greenhouse Automation System Raspbian Image Version 1.03 disk image file from this reposities release page [here](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/releases)
+#### Download the pre-built Ay-yah's Greenhouse Automation System Raspbian Image Version 1.03 disk image file from this reposities release page [here](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/releases).
 
