@@ -1,4 +1,4 @@
-# Welcome to the Ay-yah's Raspberry Pi Greenhouse Automation System Project wiki!
+# Welcome to the Ay-yah's Raspberry Pi Greenhouse Automation System Project wiki! :cherry_blossom:
 
 ![Greenhouse Structure Image Near](https://raw.githubusercontent.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/master/Images/Greenhouse%20Entrance%20Small%20Image.png)
 
