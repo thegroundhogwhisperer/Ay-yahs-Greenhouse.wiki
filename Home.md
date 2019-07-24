@@ -16,8 +16,8 @@ This is a for-fun project created for the purpose of automating and remotely mon
 * Remote Management
     * Web Portal
     * Desktop Interface
-    * SMS/Email Alerts
-    * Email Reports
+    * SMS/Email Alert
+    * Email Report
     * Historic Environmental Data
     * Scheduled/Sensor Based Irrigation
 
