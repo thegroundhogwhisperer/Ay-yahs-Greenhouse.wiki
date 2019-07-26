@@ -4,7 +4,7 @@
 
 [2. Hardware](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/2.-Hardware)
 
-    [2.1 Get Started Building](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/2.1-Get-Started-Building)
+**[2.1 Get Started Building](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/2.1-Get-Started-Building)
 
 [3. Software Installation](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki/3.-Software-Installation)
 
