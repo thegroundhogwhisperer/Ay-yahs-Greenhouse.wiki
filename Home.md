@@ -19,13 +19,12 @@ This is a for-fun project created for the purpose of automating and remotely mon
     * SMS/Email Alert
     * Email Report
     * Historic Environmental Data
-    * Scheduled/Sensor Based Irrigation
 
-* Equipment Control
+* Equipment Control (Scheduled or Sensor Based)
     * Vent Window
     * Irrigation
-    * Fan Control
-    * Lighting Control
+    * Fan
+    * Lighting
 
 * Sensors
     * Temperature
