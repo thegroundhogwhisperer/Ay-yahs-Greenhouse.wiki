@@ -21,7 +21,7 @@ This is a for-fun project created for the purpose of automating and remotely mon
     * Historic Environmental Data
 
 
-* Scheduled or Sensor Based Equipment Control
+* Scheduled/Sensor Based Equipment Control
     * Vent Window
     * Irrigation
     * Fan
