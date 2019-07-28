@@ -20,11 +20,13 @@ This is a for-fun project created for the purpose of automating and remotely mon
     * Email Report
     * Historic Environmental Data
 
+
 * Scheduled or Sensor Based Equipment Control
     * Vent Window
     * Irrigation
     * Fan
     * Lighting
+
 
 * Sensors
     * Temperature
