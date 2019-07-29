@@ -1,5 +1,4 @@
-[Home](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki) :cherry_blossom: :tulip:
-:seedling:
+[Home](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/wiki) :seedling: :cherry_blossom: :tulip:
 :blossom:
 
 
