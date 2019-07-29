@@ -28,7 +28,7 @@
 
 ***
 
-#### Ay-yah's Greenhouse Automation System Raspbian Image Version 1.04
+#### Ay-yah's Greenhouse Automation System Raspbian Image Version 1.04 - Available now with scheduled system component control.
 
 #### Download the pre-built Ay-yah's Greenhouse Automation System Raspbian Image Version 1.04 disk image file from this reposities release page [here](https://github.com/thegroundhogwhisperer/Ay-yahs-Greenhouse/releases).
 
